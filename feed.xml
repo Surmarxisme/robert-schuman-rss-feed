@@ -4,12 +4,19 @@
         <description><![CDATA[Les dernières publications de la Fondation Robert Schuman]]></description>
         <link>https://www.robert-schuman.eu</link>
         <generator>GitHub Actions RSS Generator</generator>
-        <lastBuildDate>Mon, 30 Nov 2026 07:06:06 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 01 Dec 2026 01:33:43 GMT</lastBuildDate>
         <atom:link href="https://surmarxisme.github.io/robert-schuman-rss-feed/feed.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[fr]]></language>
         <item>
-            <title><![CDATA[Cadre financier pluriannuel 2028-2034 :  la bataille des contributions et du calendrierLa négociation du Cadre financier pluriannuel (CFP), grand rendez-vous budgétaire de l’Union européenne tous les sept ans, donne toujours lieu à de fortes tensions entre États membres. Les crispations se dénouent lors de réunions extraordinaires du Conseil européen[1]. Le septième CFP, qui couvre la période 2028-2034, n’échappe pas à la règle. Mais l’ampleur des ...Lire la suiteNicolas-Jean Brehon  - 11/23/2026]]></title>
-            <description><![CDATA[La négociation du Cadre financier pluriannuel (CFP), grand rendez-vous budgétaire de l’Union européenne tous les sept ans, donne toujours lieu à de fortes tensions entre États membres. Les crispations se dénouent lors de réunions extraordinaires du Conseil européen[1]. Le septième CFP, qui couvre la période 2028-2034, n’échappe pas à la règle. Mais l’ampleur des ...Lire la suite]]></description>
+            <title><![CDATA[Armes autonomes sur le champ de bataille :  quelle puissance l'Europe veut-elle incarner ?Le 6 juillet 2026, trois civils ont été tués à Zaporijia par un drone russe qui, selon une enquête du New York Times, aurait sélectionné sa cible finale de manière autonome, sans intervention humaine. Cet épisode donne une réalité concrète aux interrogations sur la place...Lire la suiteFarah Duquesne Weber  - 11/30/2026]]></title>
+            <description><![CDATA[Le 6 juillet 2026, trois civils ont été tués à Zaporijia par un drone russe qui, selon une enquête du New York Times, aurait sélectionné sa cible finale de manière autonome, sans intervention humaine. Cet épisode donne une réalité concrète aux interrogations sur la place...Lire la suite]]></description>
+            <link>https://www.robert-schuman.eu/fr/questions-d-europe/857-armes-autonomes-sur-le-champ-de-bataille-quelle-puissance-l-europe-veut-elle-incarner</link>
+            <guid isPermaLink="false">https://www.robert-schuman.eu/fr/questions-d-europe/857-armes-autonomes-sur-le-champ-de-bataille-quelle-puissance-l-europe-veut-elle-incarner</guid>
+            <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Cadre financier pluriannuel 2028-2034 :  la bataille des contributions et du calendrierNicolas-Jean Brehon  - 11/23/2026]]></title>
+            <description><![CDATA[Cadre financier pluriannuel 2028-2034 :  la bataille des contributions et du calendrier]]></description>
             <link>https://www.robert-schuman.eu/fr/questions-d-europe/856-cadre-financier-pluriannuel-2028-2034-la-bataille-des-contributions-et-du-calendrier</link>
             <guid isPermaLink="false">https://www.robert-schuman.eu/fr/questions-d-europe/856-cadre-financier-pluriannuel-2028-2034-la-bataille-des-contributions-et-du-calendrier</guid>
             <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
@@ -76,13 +83,6 @@
             <link>https://www.robert-schuman.eu/fr/questions-d-europe/847-le-pape-l-europe-et-la-place-des-religions-sur-le-continent-le-tournant-de-leon-xiv</link>
             <guid isPermaLink="false">https://www.robert-schuman.eu/fr/questions-d-europe/847-le-pape-l-europe-et-la-place-des-religions-sur-le-continent-le-tournant-de-leon-xiv</guid>
             <pubDate>Mon, 21 Sep 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA["Tele 2", dix ans après : embarras et controverses sur l'accès aux données numériquesJean Mafart  - 9/14/2026]]></title>
-            <description><![CDATA["Tele 2", dix ans après : embarras et controverses sur l'accès aux données numériques]]></description>
-            <link>https://www.robert-schuman.eu/fr/questions-d-europe/846-tele-2-dix-ans-apres-embarras-et-controverses-sur-l-acces-aux-donnees-numeriques</link>
-            <guid isPermaLink="false">https://www.robert-schuman.eu/fr/questions-d-europe/846-tele-2-dix-ans-apres-embarras-et-controverses-sur-l-acces-aux-donnees-numeriques</guid>
-            <pubDate>Mon, 14 Sep 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
