@@ -4,12 +4,19 @@
         <description><![CDATA[Les dernières publications de la Fondation Robert Schuman]]></description>
         <link>https://www.robert-schuman.eu</link>
         <generator>GitHub Actions RSS Generator</generator>
-        <lastBuildDate>Mon, 14 Dec 2026 07:37:34 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 15 Dec 2026 09:52:18 GMT</lastBuildDate>
         <atom:link href="https://surmarxisme.github.io/robert-schuman-rss-feed/feed.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[fr]]></language>
         <item>
-            <title><![CDATA[Financement de l'effort de défense européenCe texte constitue la suite du rapport d’Eurodéfense-France du 17 mars dernier. Il détaille et précise ses propositions financières pour augmenter les capacités militaires des pays européens. Il tient compte des observations recueillies après sa publication et a été enrichi de nouvelles contributio...Lire la suiteYves-Thibault de Silguy  - 12/7/2026]]></title>
-            <description><![CDATA[Ce texte constitue la suite du rapport d’Eurodéfense-France du 17 mars dernier. Il détaille et précise ses propositions financières pour augmenter les capacités militaires des pays européens. Il tient compte des observations recueillies après sa publication et a été enrichi de nouvelles contributio...Lire la suite]]></description>
+            <title><![CDATA[Le budget européen 2028-2034 :  comment dépenser mieux pour investir plus ?Le débat sur le prochain cadre financier pluriannuel (CFP) de l’Union européenne s’annonce comme l’un des plus décisifs de son histoire récente. Alors que les négociations s’engagent dans un contexte de tensions budgétaires et géopolitiques sans précédent, une question fondamentale émerge : comment faire en sorte que chaque euro dépensé serve réellement les intérêts ...Lire la suiteSophie Barbier  - 12/14/2026]]></title>
+            <description><![CDATA[Le débat sur le prochain cadre financier pluriannuel (CFP) de l’Union européenne s’annonce comme l’un des plus décisifs de son histoire récente. Alors que les négociations s’engagent dans un contexte de tensions budgétaires et géopolitiques sans précédent, une question fondamentale émerge : comment faire en sorte que chaque euro dépensé serve réellement les intérêts ...Lire la suite]]></description>
+            <link>https://www.robert-schuman.eu/fr/questions-d-europe/859-le-budget-europeen-2028-2034-comment-depenser-mieux-pour-investir-plus</link>
+            <guid isPermaLink="false">https://www.robert-schuman.eu/fr/questions-d-europe/859-le-budget-europeen-2028-2034-comment-depenser-mieux-pour-investir-plus</guid>
+            <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Financement de l'effort de défense européenYves-Thibault de Silguy  - 12/7/2026]]></title>
+            <description><![CDATA[Financement de l'effort de défense européen]]></description>
             <link>https://www.robert-schuman.eu/fr/questions-d-europe/858-financement-de-l-effort-de-defense-europeen</link>
             <guid isPermaLink="false">https://www.robert-schuman.eu/fr/questions-d-europe/858-financement-de-l-effort-de-defense-europeen</guid>
             <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
@@ -76,13 +83,6 @@
             <link>https://www.robert-schuman.eu/fr/questions-d-europe/849-aux-racines-de-l-europe-pour-la-paix-et-l-unite</link>
             <guid isPermaLink="false">https://www.robert-schuman.eu/fr/questions-d-europe/849-aux-racines-de-l-europe-pour-la-paix-et-l-unite</guid>
             <pubDate>Mon, 05 Oct 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Vers quel nouveau monde ?Louis Caudron  - 9/28/2026]]></title>
-            <description><![CDATA[Vers quel nouveau monde ?]]></description>
-            <link>https://www.robert-schuman.eu/fr/questions-d-europe/848-vers-quel-nouveau-monde</link>
-            <guid isPermaLink="false">https://www.robert-schuman.eu/fr/questions-d-europe/848-vers-quel-nouveau-monde</guid>
-            <pubDate>Mon, 28 Sep 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
