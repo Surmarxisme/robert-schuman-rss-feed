@@ -4,12 +4,20 @@
         <description><![CDATA[Les dernières publications de la Fondation Robert Schuman]]></description>
         <link>https://www.robert-schuman.eu</link>
         <generator>GitHub Actions RSS Generator</generator>
-        <lastBuildDate>Mon, 21 Dec 2026 04:47:37 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 14:43:15 GMT</lastBuildDate>
         <atom:link href="https://surmarxisme.github.io/robert-schuman-rss-feed/feed.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[fr]]></language>
         <item>
-            <title><![CDATA[Le budget européen 2028-2034 :  comment dépenser mieux pour investir plus ?Le débat sur le prochain cadre financier pluriannuel (CFP) de l’Union européenne s’annonce comme l’un des plus décisifs de son histoire récente. Alors que les négociations s’engagent dans un contexte de tensions budgétaires et géopolitiques sans précédent, une question fondamentale émerge : comment faire en sorte que chaque euro dépensé serve réellement les intérêts...Lire la suiteSophie Barbier  - 12/14/2026]]></title>
-            <description><![CDATA[Sophie Barbier]]></description>
+            <title><![CDATA[Guerre asymétrique des savoirs : un enjeu civilisationnel pour l'EuropePartie 2 
+Dans un précédent article, nous nous sommes attachés à expliquer comment l’Europe était au fil du temps devenue la cible numéro un des ingérences étrangères au sein du monde académique. Notre prise de conscience récente...Lire la suiteAndré Gattolin  - 12/21/2026]]></title>
+            <description><![CDATA[André Gattolin]]></description>
+            <link>https://www.robert-schuman.eu/fr/questions-d-europe/860-guerre-asymetrique-des-savoirs-un-enjeu-civilisationnel-pour-l-europe</link>
+            <guid isPermaLink="false">https://www.robert-schuman.eu/fr/questions-d-europe/860-guerre-asymetrique-des-savoirs-un-enjeu-civilisationnel-pour-l-europe</guid>
+            <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Le budget européen 2028-2034 :  comment dépenser mieux pour investir plus ?Sophie Barbier  - 12/14/2026]]></title>
+            <description><![CDATA[Le budget européen 2028-2034 :  comment dépenser mieux pour investir plus ?]]></description>
             <link>https://www.robert-schuman.eu/fr/questions-d-europe/859-le-budget-europeen-2028-2034-comment-depenser-mieux-pour-investir-plus</link>
             <guid isPermaLink="false">https://www.robert-schuman.eu/fr/questions-d-europe/859-le-budget-europeen-2028-2034-comment-depenser-mieux-pour-investir-plus</guid>
             <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
@@ -76,13 +84,6 @@
             <link>https://www.robert-schuman.eu/fr/questions-d-europe/850-qui-paie-ses-dettes</link>
             <guid isPermaLink="false">https://www.robert-schuman.eu/fr/questions-d-europe/850-qui-paie-ses-dettes</guid>
             <pubDate>Mon, 12 Oct 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Aux racines de l'Europe pour la paix et l'unitéPape Léon XIV  - 10/5/2026]]></title>
-            <description><![CDATA[Aux racines de l'Europe pour la paix et l'unité]]></description>
-            <link>https://www.robert-schuman.eu/fr/questions-d-europe/849-aux-racines-de-l-europe-pour-la-paix-et-l-unite</link>
-            <guid isPermaLink="false">https://www.robert-schuman.eu/fr/questions-d-europe/849-aux-racines-de-l-europe-pour-la-paix-et-l-unite</guid>
-            <pubDate>Mon, 05 Oct 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
